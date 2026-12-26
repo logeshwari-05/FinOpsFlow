@@ -1,0 +1,10 @@
+Usage Cost = CALCULATE(SUM(fact_cost[EffectiveCost]), fact_cost[ChargeCategory] = "Usage")
+Net Cost = SUM(fact_cost[EffectiveCost])
+Credits = CALCULATE(SUM(fact_cost[EffectiveCost]), fact_cost[ChargeCategory] = "Credit")
+List Cost = CALCULATE(SUM(fact_cost[ListCost]), fact_cost[ChargeCategory] = "Usage")
+Saving vs List = [List Cost] - [Usage Cost]
+Untagged Cost = CALCULATE([Usage Cost], fact_cost[is_tagged] = 0)
+Untagged % = DIVIDE([Untagged Cost], [Usage Cost])
+Transactions (Simulated) = SUM(business_metrics_SIMULATED[transactions])
+Cost per 1000 Tx (Simulated) = DIVIDE([Usage Cost], [Transactions (Simulated)]) * 1000
+Cumulative Usage Cost = CALCULATE([Usage Cost], FILTER(ALLSELECTED(dim_date), dim_date[date] <= MAX(dim_date[date])))

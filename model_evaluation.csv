@@ -1,0 +1,4 @@
+z_threshold,precision_on_injected,recall,f1,trials,services_tested
+2.5,0.973,0.934,0.953,500,4
+3.5,0.978,0.878,0.925,500,4
+5.0,0.976,0.802,0.88,500,4
