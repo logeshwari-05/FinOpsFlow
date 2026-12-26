@@ -1,0 +1,101 @@
+service_key,ProviderName,ServiceCategory,ServiceName
+1,AWS,Analytics,AWS Glue
+2,AWS,Analytics,Amazon QuickSight
+3,AWS,Analytics,Amazon Redshift
+4,AWS,Business Applications,Amazon Simple Email Service
+5,AWS,Business Applications,Amazon WorkDocs
+6,AWS,Business Applications,AmazonWorkMail
+7,AWS,Compute,AWS Lambda
+8,AWS,Compute,AWS Step Functions
+9,AWS,Compute,Amazon Elastic Compute Cloud
+10,AWS,Compute,Amazon Elastic Container Registry Public
+11,AWS,Compute,Amazon Lightsail
+12,AWS,Compute,Savings Plans for AWS Compute usage
+13,AWS,Databases,Amazon DocumentDB (with MongoDB compatibility)
+14,AWS,Databases,Amazon DynamoDB
+15,AWS,Databases,Amazon ElastiCache
+16,AWS,Databases,Amazon OpenSearch Service
+17,AWS,Databases,Amazon Relational Database Service
+18,AWS,Developer Tools,AWS X-Ray
+19,AWS,Developer Tools,Amazon DevOps Guru
+20,AWS,Identity,AWS Key Management Service
+21,AWS,Identity,AWS Secrets Manager
+22,AWS,Integration,Amazon Simple Notification Service
+23,AWS,Integration,Amazon Simple Queue Service
+24,AWS,Integration,CloudWatch Events
+25,AWS,Management and Governance,AWS CloudFormation
+26,AWS,Management and Governance,AWS CloudTrail
+27,AWS,Management and Governance,AWS Config
+28,AWS,Management and Governance,AWS Systems Manager
+29,AWS,Management and Governance,AmazonCloudWatch
+30,AWS,Migration,AWS Transfer Family
+31,AWS,Networking,AWS Data Transfer
+32,AWS,Networking,Amazon API Gateway
+33,AWS,Networking,Amazon CloudFront
+34,AWS,Networking,Amazon Route 53
+35,AWS,Networking,Amazon Virtual Private Cloud
+36,AWS,Networking,Elastic Load Balancing
+37,AWS,Other,AWS App Runner
+38,AWS,Other,Amazon EC2 Container Registry (ECR)
+39,AWS,Other,Amazon Elastic Container Service
+40,AWS,Other,Amazon Elastic Container Service for Kubernetes
+41,AWS,Other,Datadog
+42,AWS,Other,Red Hat OpenShift Service on AWS
+43,AWS,Security,AWS Security Hub
+44,AWS,Security,AWS WAF
+45,AWS,Security,Amazon GuardDuty
+46,AWS,Storage,AWS Backup
+47,AWS,Storage,Amazon Elastic Compute Cloud
+48,AWS,Storage,Amazon Elastic File System
+49,AWS,Storage,Amazon Glacier
+50,AWS,Storage,Amazon Simple Storage Service
+51,AWS,Web,Amazon Location Service
+52,Microsoft,AI and Machine Learning,Azure Machine Learning
+53,Microsoft,Analytics,Azure Synapse Analytics
+54,Microsoft,Analytics,Microsoft.Fabric
+55,Microsoft,Compute,Azure Container Instances
+56,Microsoft,Compute,Azure Container Registry
+57,Microsoft,Compute,Azure Kubernetes Service
+58,Microsoft,Compute,Azure Savings Plan for Compute
+59,Microsoft,Compute,Virtual Machine Scale Sets
+60,Microsoft,Compute,Virtual Machines
+61,Microsoft,Databases,Azure DB for MySQL
+62,Microsoft,Databases,Azure SQL Database
+63,Microsoft,Developer Tools,App Configuration
+64,Microsoft,Developer Tools,Azure Load Testing
+65,Microsoft,Integration,Azure Data Factory
+66,Microsoft,Integration,Event Grid
+67,Microsoft,Integration,Logic Apps
+68,Microsoft,Integration,Service Bus
+69,Microsoft,Management and Governance,Azure Monitor
+70,Microsoft,Networking,Application Gateway
+71,Microsoft,Networking,Azure DNS
+72,Microsoft,Networking,Azure ExpressRoute
+73,Microsoft,Networking,Azure Private Link
+74,Microsoft,Networking,Load Balancer
+75,Microsoft,Networking,Virtual Network
+76,Microsoft,Other,Azure App Service
+77,Microsoft,Other,Azure Data Factory v2
+78,Microsoft,Other,Azure Synapse Analytics
+79,Microsoft,Other,Load Balancer
+80,Microsoft,Other,SQL Database
+81,Microsoft,Other,SQL Managed Instance
+82,Microsoft,Other,Virtual Network
+83,Microsoft,Security,Key Vault
+84,Microsoft,Security,Microsoft Defender for Cloud
+85,Microsoft,Storage,Azure File Sync
+86,Microsoft,Storage,Azure Site Recovery
+87,Microsoft,Storage,Storage Accounts
+88,Microsoft,Web,Azure App Service
+89,Oracle,Compute,COMPUTE
+90,Oracle,Compute,OKE_CONTROL_PLANE
+91,Oracle,Identity,IDENTITY_AND_ACCESS_MANAGEMENT
+92,Oracle,Networking,NETWORK
+93,Oracle,Others,ORALB
+94,Oracle,Others,TELEMETRY
+95,Oracle,Storage,BLOCK_STORAGE
+96,Oracle,Storage,FILESTORAGESERVICE
+97,Oracle,Storage,OBJECTSTORE
+98,Oracle,Unknown,ODSP
+99,Oracle,Unknown,ORACLE_STREAMING_SERVICE
+100,Oracle,Web,OPENSEARCH
